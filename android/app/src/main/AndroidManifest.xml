@@ -13,6 +13,7 @@ xmlns:tools="http://schemas.android.com/tools">
       android:usesCleartextTraffic="${usesCleartextTraffic}"
       android:supportsRtl="true"
       tools:remove="android:pageSizeCompat"
+      android:enableOnBackInvokedCallback="false"
       >
       <activity
         android:name=".MainActivity"
